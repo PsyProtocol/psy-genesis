@@ -20,7 +20,7 @@
       "name": "deposit_tree",
       "deployer": 0,
       "abi_path": "PsyDepositTreeContract.json",
-      "state_tree_height": 21
+      "state_tree_height": 15
     },
     {
       "contract_id": 3,
