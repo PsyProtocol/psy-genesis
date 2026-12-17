@@ -42,6 +42,13 @@
       "deployer": 0,
       "abi_path": "PsyFaucetContract.json",
       "state_tree_height": 31
+    },
+    {
+      "contract_id": 6,
+      "name": "eth",
+      "deployer": 0,
+      "abi_path": "ETHTokenContract.json",
+      "state_tree_height": 32
     }
   ],
   "contracts": []
