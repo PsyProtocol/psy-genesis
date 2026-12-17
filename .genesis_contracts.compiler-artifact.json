@@ -1,10 +1,10 @@
 {
-  "compilerRevision": "0e99c889b9edd71e68650a0624b87a536d5c38b2",
-  "compilerSourcesHash": "b8ff62f4a4edd745614847f2239944c0a330c37327be3fa21fe1cd4429fbfe8f",
-  "artifactSha256": "c8a3129b1eacc4e2d168663273324fabe39a4187b50b7d7227e7eb98bc8f2c02",
-  "artifactByteSize": 3966203,
-  "tokenArtifactSha256": "811551c919b1aedc147d5262bfe1e047f8d3ea318bcd64841fbe2a47cf56c509",
-  "tokenArtifactByteSize": 269558,
-  "tokenUpdateArtifactSha256": "db2413d31f7c108ed5c32161e87256ca4deea123c46136fd9a7f06cd90cea327",
-  "tokenUpdateArtifactByteSize": 268229
+  "compilerRevision": "cb2767b06e50d8ed7ee89e4ff61caccd5dba56ef",
+  "compilerSourcesHash": "3db41e79f1de0e39f3fccecf97fac4256c2b811fc9dc8fb7edab788607f91a95",
+  "artifactSha256": "4851feae6008ff7c363c6a18e9ae0fc46e85894ffc77e70ea5fe7348b76405aa",
+  "artifactByteSize": 4115019,
+  "tokenArtifactSha256": "db686e72a5b567139c2db5e9862c0a68999800113b39a5fb1fee2045a8d4453e",
+  "tokenArtifactByteSize": 273790,
+  "tokenUpdateArtifactSha256": "afca4e95ba7d026ec9f3cef8d3b92aa60e371c752137a070bc582191025fcb14",
+  "tokenUpdateArtifactByteSize": 272461
 }
