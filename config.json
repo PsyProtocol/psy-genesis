@@ -78,11 +78,136 @@
       ],
       "l1_config_url": "http://127.0.0.1:5177/config.json",
       "guardian_configs": [
-        { "id": 1, "listen_address": "127.0.0.1:15441" },
-        { "id": 2, "listen_address": "127.0.0.1:15442" },
-        { "id": 3, "listen_address": "127.0.0.1:15443" }
+        {
+          "id": 1,
+          "listen_address": "127.0.0.1:15441"
+        },
+        {
+          "id": 2,
+          "listen_address": "127.0.0.1:15442"
+        },
+        {
+          "id": 3,
+          "listen_address": "127.0.0.1:15443"
+        }
       ],
-      "guardian_history": { "listen_address": "127.0.0.1:15450" }
+      "guardian_history": {
+        "listen_address": "127.0.0.1:15450"
+      },
+      "genesis": {
+        "protocol_config": {
+          "map_base_slot": 0,
+          "map_capacity": 1024,
+          "multisig_threshold": 2,
+          "assets": [
+            {
+              "contract_id": 0,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 4,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 6,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            }
+          ],
+          "routes": [],
+          "multisig": {}
+        },
+        "faucet": {
+          "enabled": true,
+          "operator_count": 10,
+          "contract_id": 5,
+          "per_claim_amount": "1000000000000",
+          "operator_public_keys": []
+        },
+        "system_account_fee_balance": "1000000000000000",
+        "validators": []
+      },
+      "l1": {
+        "timelock": {
+          "delay": 60,
+          "minimum_delay": 1,
+          "grace_period": 604800,
+          "maximum_delay": 604800
+        },
+        "chains": {
+          "ethereum": {
+            "chain_id": 31337,
+            "chain_index": 0,
+            "safe": null,
+            "proposer": null,
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "weth": {
+              "deploy_name": "WETH9"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "bsc": {
+            "chain_id": 31338,
+            "chain_index": 1,
+            "safe": null,
+            "proposer": null,
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "base": {
+            "chain_id": 31339,
+            "chain_index": 2,
+            "safe": null,
+            "proposer": null,
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "weth": {
+              "deploy_name": "WETH9"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          }
+        }
+      }
     },
     "testnet": {
       "magic": "0x1337CF514544CF69",
@@ -154,10 +279,123 @@
         "https://app-stg.psy-protocol.xyz"
       ],
       "l1_config_url": "https://psy-config-stg.pages.dev/config.json",
-      "genesis": {},
+      "genesis": {
+        "protocol_config": {
+          "map_base_slot": 0,
+          "map_capacity": 1024,
+          "multisig_threshold": 2,
+          "assets": [
+            {
+              "contract_id": 0,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 4,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 6,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            }
+          ],
+          "routes": [],
+          "multisig": {}
+        },
+        "faucet": {
+          "enabled": true,
+          "operator_count": 10,
+          "contract_id": 5,
+          "per_claim_amount": "1000000000000",
+          "operator_public_keys": []
+        },
+        "system_account_fee_balance": "1000000000000000",
+        "validators": []
+      },
       "whitelist": {
         "enabled": false,
         "secp256k1": []
+      },
+      "l1": {
+        "timelock": {
+          "delay": 300,
+          "minimum_delay": 60,
+          "grace_period": 604800,
+          "maximum_delay": 604800
+        },
+        "chains": {
+          "ethereum": {
+            "chain_id": 11155111,
+            "chain_index": 0,
+            "safe": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "proposer": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "weth": {
+              "deploy_name": "WETH9"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "bsc": {
+            "chain_id": 97,
+            "chain_index": 1,
+            "safe": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "proposer": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "base": {
+            "chain_id": 84532,
+            "chain_index": 2,
+            "safe": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "proposer": "0x490f8192725255C2C3dE0CbCE66312335Ca019Ad",
+            "usdt": {
+              "deploy_name": "USDTToken",
+              "scale": "1",
+              "display_symbol": "pUSDT"
+            },
+            "weth": {
+              "deploy_name": "WETH9"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          }
+        }
       }
     },
     "mainnet": {
@@ -199,9 +437,7 @@
       "system_prove_proxy_url": [
         "https://prove.psy.xyz"
       ],
-      "faucet_rpc_url": [
-        "https://faucet.psy.xyz"
-      ],
+      "faucet_rpc_url": [],
       "api_services_url": [
         "https://services.psy.xyz"
       ],
@@ -233,6 +469,105 @@
       "whitelist": {
         "enabled": false,
         "secp256k1": []
+      },
+      "genesis": {
+        "protocol_config": {
+          "map_base_slot": 0,
+          "map_capacity": 1024,
+          "multisig_threshold": 2,
+          "assets": [
+            {
+              "contract_id": 0,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 4,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            },
+            {
+              "contract_id": 6,
+              "withdrawal_limit": "10000000000000",
+              "cooldown_checkpoints": 10,
+              "multisig_id": 1,
+              "paused": false
+            }
+          ],
+          "routes": [],
+          "multisig": {}
+        },
+        "faucet": {
+          "enabled": false,
+          "operator_count": 0,
+          "contract_id": 5,
+          "per_claim_amount": "0",
+          "operator_public_keys": []
+        },
+        "system_account_fee_balance": "1000000000000000",
+        "validators": []
+      },
+      "l1": {
+        "timelock": {
+          "delay": 172800,
+          "minimum_delay": 172800,
+          "grace_period": 604800,
+          "maximum_delay": 604800
+        },
+        "chains": {
+          "ethereum": {
+            "chain_id": 1,
+            "chain_index": 0,
+            "safe": null,
+            "proposer": null,
+            "usdt": {
+              "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+              "scale": "1",
+              "display_symbol": "USDT"
+            },
+            "weth": {
+              "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+            },
+            "psy": {
+              "deploy_name": "PsyToken",
+              "scale": "1",
+              "display_symbol": "PSY"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "base": {
+            "chain_id": 8453,
+            "chain_index": 2,
+            "safe": null,
+            "proposer": null,
+            "weth": {
+              "address": "0x4200000000000000000000000000000000000006"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          },
+          "bsc": {
+            "chain_id": 56,
+            "chain_index": 1,
+            "safe": null,
+            "proposer": null,
+            "usdt": {
+              "address": "0x55d398326f99059fF775485246999027B3197955",
+              "scale": "1000000000000",
+              "display_symbol": "USDT"
+            },
+            "deposit_fee_bps": 30,
+            "withdrawal_fee_bps": 30,
+            "root_history_size": 256
+          }
+        }
       }
     }
   },
