@@ -43,8 +43,8 @@
     ]
   },
   "compiler_artifact": {
-    "compilerRevision": "460b863af307f45a5438d5b9d2a3329588d2b410",
-    "compilerSourcesHash": "c5377eccd2bc27800f76ca33600ab826ac8138d9a561f86817860fcf3df236e6",
+    "compilerRevision": "893d1c8d1174e2828b49c79a0f965c4552ac0f86",
+    "compilerSourcesHash": "493cc5f942c6bb3214e97af06bf63e3763011d109c240afa1b3a663a1ea8c23a",
     "artifactSha256": "2177c9db6689af7d5a38a143e0cc6f08b46083fc10a280d24b257bfb8a01d963",
     "artifactByteSize": 3642487,
     "tokenArtifactSha256": "68dc0412df7903065ac776eaf98cc17452ec5e81e17920cd6fa0669ebfc6a910",
