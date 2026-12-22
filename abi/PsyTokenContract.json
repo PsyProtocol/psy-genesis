@@ -14,7 +14,7 @@
         "felt_size": 1
       },
       {
-        "name": "last_withdrawal_checkpoint",
+        "name": "reserved_1",
         "type": {
           "kind": "primitive",
           "name": "Felt"
@@ -117,7 +117,7 @@
         },
         {
           "field_id": 2,
-          "name": "last_withdrawal_checkpoint",
+          "name": "reserved_1",
           "type": {
             "kind": "primitive",
             "name": "Felt"

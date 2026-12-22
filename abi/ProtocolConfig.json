@@ -135,6 +135,24 @@
         "output_felt_count": 4
       },
       {
+        "name": "get_global_pause",
+        "method_id": 766949301,
+        "state_mutability": "view",
+        "inputs": [],
+        "outputs": [
+          {
+            "name": "return",
+            "type": {
+              "kind": "primitive",
+              "name": "Felt"
+            },
+            "felt_size": 1
+          }
+        ],
+        "input_felt_count": 0,
+        "output_felt_count": 1
+      },
+      {
         "name": "get_multisig",
         "method_id": 2676132076,
         "state_mutability": "view",
@@ -269,7 +287,7 @@
       },
       {
         "name": "set_asset",
-        "method_id": 1074378188,
+        "method_id": 2915040086,
         "state_mutability": "external",
         "inputs": [
           {
@@ -313,7 +331,33 @@
             "felt_size": 1
           },
           {
-            "name": "cooldown",
+            "name": "salt",
+            "type": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "felt_size": 4
+          }
+        ],
+        "outputs": [],
+        "input_felt_count": 9,
+        "output_felt_count": 0
+      },
+      {
+        "name": "set_global_pause",
+        "method_id": 2954726938,
+        "state_mutability": "external",
+        "inputs": [
+          {
+            "name": "schedule_id",
+            "type": {
+              "kind": "primitive",
+              "name": "Felt"
+            },
+            "felt_size": 1
+          },
+          {
+            "name": "paused",
             "type": {
               "kind": "primitive",
               "name": "Felt"
@@ -330,7 +374,7 @@
           }
         ],
         "outputs": [],
-        "input_felt_count": 10,
+        "input_felt_count": 6,
         "output_felt_count": 0
       },
       {

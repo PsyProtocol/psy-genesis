@@ -577,49 +577,6 @@
         "output_felt_count": 1
       },
       {
-        "name": "is_known_root_hash",
-        "method_id": 219410164,
-        "state_mutability": "view",
-        "inputs": [
-          {
-            "name": "chain_index",
-            "type": {
-              "kind": "primitive",
-              "name": "Felt"
-            },
-            "felt_size": 1
-          },
-          {
-            "name": "root_lo",
-            "type": {
-              "kind": "primitive",
-              "name": "Hash"
-            },
-            "felt_size": 4
-          },
-          {
-            "name": "root_hi",
-            "type": {
-              "kind": "primitive",
-              "name": "Hash"
-            },
-            "felt_size": 4
-          }
-        ],
-        "outputs": [
-          {
-            "name": "return",
-            "type": {
-              "kind": "primitive",
-              "name": "Felt"
-            },
-            "felt_size": 1
-          }
-        ],
-        "input_felt_count": 9,
-        "output_felt_count": 1
-      },
-      {
         "name": "set_chain_root",
         "method_id": 4192350829,
         "state_mutability": "external",

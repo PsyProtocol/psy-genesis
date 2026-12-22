@@ -103,21 +103,18 @@
             {
               "contract_id": 0,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 4,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             }
@@ -288,21 +285,18 @@
             {
               "contract_id": 0,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 4,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             }
@@ -479,21 +473,18 @@
             {
               "contract_id": 0,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 4,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
               "withdrawal_limit": "10000000000000",
-              "cooldown_checkpoints": 10,
               "multisig_id": 1,
               "paused": false
             }
