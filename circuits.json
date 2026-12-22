@@ -111,10 +111,10 @@
   "networks": {
     "localhost": {
       "bridge": {
-        "bridgeAggCircuitFingerprint": "0x9a735ccf2f68c3f2dfe6fc123dd6fce2e14db406f5ecb11594c88c02a6d81039",
-        "depositCircuitFingerprint": "0x9f4e23012dc7c209a426d93059c4461f9e0d770c5255b8d84c40e65b3938de55",
+        "bridgeAggCircuitFingerprint": "0x568b8eae40db8f7af65fc959569cad8561bafa50fde64fe9ddc9fee32e68cdbf",
+        "depositCircuitFingerprint": "0x3aedd5101bd331975fba0c9342ccca876305b16e328ae5b5406b4e3563789d7a",
         "rewardClaimCircuitFingerprint": "0x17fbe8bd698b1ef2ac99783f5e83e5d6015cb00f83b2e0da789ab96e1319ec1d",
-        "withdrawalCircuitFingerprint": "0xb52e2bc567ee19ca0c1cc8913de4fe3ee04b91105e1b1cb808443b961a8472ab"
+        "withdrawalCircuitFingerprint": "0x51cb0dc5606ef6412cb64967cf75f5cdfc1b4cf917b027f55681a79af1dd6b2e"
       },
       "cached_circuit_library": {
         "circuits": [
@@ -1536,10 +1536,10 @@
     },
     "testnet": {
       "bridge": {
-        "bridgeAggCircuitFingerprint": "0x9a735ccf2f68c3f2dfe6fc123dd6fce2e14db406f5ecb11594c88c02a6d81039",
-        "depositCircuitFingerprint": "0x9f4e23012dc7c209a426d93059c4461f9e0d770c5255b8d84c40e65b3938de55",
+        "bridgeAggCircuitFingerprint": "0x568b8eae40db8f7af65fc959569cad8561bafa50fde64fe9ddc9fee32e68cdbf",
+        "depositCircuitFingerprint": "0x3aedd5101bd331975fba0c9342ccca876305b16e328ae5b5406b4e3563789d7a",
         "rewardClaimCircuitFingerprint": "0x17fbe8bd698b1ef2ac99783f5e83e5d6015cb00f83b2e0da789ab96e1319ec1d",
-        "withdrawalCircuitFingerprint": "0xb52e2bc567ee19ca0c1cc8913de4fe3ee04b91105e1b1cb808443b961a8472ab"
+        "withdrawalCircuitFingerprint": "0x51cb0dc5606ef6412cb64967cf75f5cdfc1b4cf917b027f55681a79af1dd6b2e"
       },
       "cached_circuit_library": {
         "circuits": [
