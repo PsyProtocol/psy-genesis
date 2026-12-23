@@ -108,13 +108,13 @@
             },
             {
               "contract_id": 4,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "10000000000",
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "100000000000",
               "multisig_id": 1,
               "paused": false
             }
@@ -290,13 +290,13 @@
             },
             {
               "contract_id": 4,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "10000000000",
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "100000000000",
               "multisig_id": 1,
               "paused": false
             }
@@ -478,13 +478,13 @@
             },
             {
               "contract_id": 4,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "10000000000",
               "multisig_id": 1,
               "paused": false
             },
             {
               "contract_id": 6,
-              "withdrawal_limit": "10000000000000",
+              "withdrawal_limit": "100000000000",
               "multisig_id": 1,
               "paused": false
             }
