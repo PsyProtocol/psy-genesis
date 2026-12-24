@@ -108,6 +108,48 @@
         "output_felt_count": 0
       },
       {
+        "name": "designate_asset",
+        "method_id": 3055032472,
+        "state_mutability": "external",
+        "inputs": [
+          {
+            "name": "schedule_id",
+            "type": {
+              "kind": "primitive",
+              "name": "Felt"
+            },
+            "felt_size": 1
+          },
+          {
+            "name": "asset_id",
+            "type": {
+              "kind": "primitive",
+              "name": "Felt"
+            },
+            "felt_size": 1
+          },
+          {
+            "name": "leaf_hash",
+            "type": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "felt_size": 4
+          },
+          {
+            "name": "salt",
+            "type": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "felt_size": 4
+          }
+        ],
+        "outputs": [],
+        "input_felt_count": 10,
+        "output_felt_count": 0
+      },
+      {
         "name": "get_asset",
         "method_id": 2154092283,
         "state_mutability": "view",
@@ -133,6 +175,29 @@
         ],
         "input_felt_count": 1,
         "output_felt_count": 4
+      },
+      {
+        "name": "get_asset_registry",
+        "method_id": 3063213103,
+        "state_mutability": "view",
+        "inputs": [],
+        "outputs": [
+          {
+            "name": "return",
+            "type": {
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "Hash"
+              },
+              "length": 2,
+              "item_felt_size": 4
+            },
+            "felt_size": 8
+          }
+        ],
+        "input_felt_count": 0,
+        "output_felt_count": 8
       },
       {
         "name": "get_global_pause",

@@ -1,12 +1,113 @@
 {
-  "compiler_artifact": {
-    "artifactByteSize": 3930246,
-    "artifactSha256": "0e4066ef7a75f33d1c53d363b439bde24411342d9ad7fde8e903580b35925c58",
-    "compilerRevision": "893d1c8d1174e2828b49c79a0f965c4552ac0f86",
-    "compilerSourcesHash": "493cc5f942c6bb3214e97af06bf63e3763011d109c240afa1b3a663a1ea8c23a",
-    "tokenArtifactByteSize": 300735,
-    "tokenArtifactSha256": "3af3da9d81bebb20470d2de2ea813fbd80dd5b193b5ea75a242fe2547214c644"
+  "signatures": {
+    "EthPersonalSECP256K1Sign": {
+      "defaultVersion": 1,
+      "versions": [
+        {
+          "fingerprint": "71b13d501e8a928d374f79942a48a3dba879f766983ea905af1f1720febda1a8",
+          "version": 1
+        }
+      ]
+    },
+    "SECP256K1Sign": {
+      "defaultVersion": 1,
+      "versions": [
+        {
+          "fingerprint": "aa4aeab390aa4f69228cae3f4602c911bee7145fea3198b899062692b87a5c15",
+          "version": 1
+        }
+      ]
+    },
+    "ZKSign": {
+      "defaultVersion": 1,
+      "versions": [
+        {
+          "fingerprint": "f741eb9792c88ac9914f550fccdde794ccf30ab2bfc7fd31dcf5d37dfb1356b7",
+          "version": 1
+        }
+      ]
+    }
   },
+  "privacy": {
+    "private_note_inclusion": [
+      "10738301016415189513",
+      "5986222276620211797",
+      "5966347786143973070",
+      "4151950075113707730"
+    ],
+    "shield_deposit_claim": [
+      "18265717640233486511",
+      "9033757262014302599",
+      "14740727223708730766",
+      "13727352385071218022"
+    ]
+  },
+  "compiler_artifact": {
+    "compilerRevision": "d08112023ea00d6267612a7ef84dbd1ab363b19f",
+    "compilerSourcesHash": "0167ac11ba0d26b42affe5f1768ce419adfb387a3a77f61db0243f5823eb490e",
+    "artifactSha256": "5df1b9ff75108c8a64fe18d88d897f1220598ddb90f9844103c4d42c5b786d5a",
+    "artifactByteSize": 3984748,
+    "tokenArtifactSha256": "e10555d7edcab7b447d8e3ce17ba232f7450b71935e4adb23176799b185a9333",
+    "tokenArtifactByteSize": 305570
+  },
+  "precompiles": [
+    {
+      "contract_id": 0,
+      "name": "token",
+      "contract_name": "PsyTokenContract",
+      "deployer": 0,
+      "abi_file": "PsyTokenContract.json",
+      "state_tree_height": 32
+    },
+    {
+      "contract_id": 1,
+      "name": "protocol_config",
+      "contract_name": "ProtocolConfig",
+      "deployer": 0,
+      "abi_file": "ProtocolConfig.json",
+      "state_tree_height": 11
+    },
+    {
+      "contract_id": 2,
+      "name": "deposit_tree",
+      "contract_name": "PsyDepositTreeContract",
+      "deployer": 0,
+      "abi_file": "PsyDepositTreeContract.json",
+      "state_tree_height": 15
+    },
+    {
+      "contract_id": 3,
+      "name": "withdrawal_tree",
+      "contract_name": "PsyWithdrawalTreeContract",
+      "deployer": 0,
+      "abi_file": "PsyWithdrawalTreeContract.json",
+      "state_tree_height": 15
+    },
+    {
+      "contract_id": 4,
+      "name": "usdt",
+      "contract_name": "USDTTokenContract",
+      "deployer": 0,
+      "abi_file": "USDTTokenContract.json",
+      "state_tree_height": 32
+    },
+    {
+      "contract_id": 5,
+      "name": "faucet",
+      "contract_name": "PsyFaucetContract",
+      "deployer": 0,
+      "abi_file": "PsyFaucetContract.json",
+      "state_tree_height": 31
+    },
+    {
+      "contract_id": 6,
+      "name": "eth",
+      "contract_name": "ETHTokenContract",
+      "deployer": 0,
+      "abi_file": "ETHTokenContract.json",
+      "state_tree_height": 32
+    }
+  ],
   "networks": {
     "localhost": {
       "bridge": {
@@ -2837,107 +2938,6 @@
         "verifier_len": 1941,
         "verifier_sha256": "83c35be4f7300e134969aab484ae34104a751b8744e0b1240497af5d03d394af"
       }
-    }
-  },
-  "precompiles": [
-    {
-      "abi_file": "PsyTokenContract.json",
-      "contract_id": 0,
-      "contract_name": "PsyTokenContract",
-      "deployer": 0,
-      "name": "token",
-      "state_tree_height": 32
-    },
-    {
-      "abi_file": "ProtocolConfig.json",
-      "contract_id": 1,
-      "contract_name": "ProtocolConfig",
-      "deployer": 0,
-      "name": "protocol_config",
-      "state_tree_height": 11
-    },
-    {
-      "abi_file": "PsyDepositTreeContract.json",
-      "contract_id": 2,
-      "contract_name": "PsyDepositTreeContract",
-      "deployer": 0,
-      "name": "deposit_tree",
-      "state_tree_height": 15
-    },
-    {
-      "abi_file": "PsyWithdrawalTreeContract.json",
-      "contract_id": 3,
-      "contract_name": "PsyWithdrawalTreeContract",
-      "deployer": 0,
-      "name": "withdrawal_tree",
-      "state_tree_height": 15
-    },
-    {
-      "abi_file": "USDTTokenContract.json",
-      "contract_id": 4,
-      "contract_name": "USDTTokenContract",
-      "deployer": 0,
-      "name": "usdt",
-      "state_tree_height": 32
-    },
-    {
-      "abi_file": "PsyFaucetContract.json",
-      "contract_id": 5,
-      "contract_name": "PsyFaucetContract",
-      "deployer": 0,
-      "name": "faucet",
-      "state_tree_height": 31
-    },
-    {
-      "abi_file": "ETHTokenContract.json",
-      "contract_id": 6,
-      "contract_name": "ETHTokenContract",
-      "deployer": 0,
-      "name": "eth",
-      "state_tree_height": 32
-    }
-  ],
-  "privacy": {
-    "private_note_inclusion": [
-      "10738301016415189513",
-      "5986222276620211797",
-      "5966347786143973070",
-      "4151950075113707730"
-    ],
-    "shield_deposit_claim": [
-      "18265717640233486511",
-      "9033757262014302599",
-      "14740727223708730766",
-      "13727352385071218022"
-    ]
-  },
-  "signatures": {
-    "EthPersonalSECP256K1Sign": {
-      "defaultVersion": 1,
-      "versions": [
-        {
-          "fingerprint": "71b13d501e8a928d374f79942a48a3dba879f766983ea905af1f1720febda1a8",
-          "version": 1
-        }
-      ]
-    },
-    "SECP256K1Sign": {
-      "defaultVersion": 1,
-      "versions": [
-        {
-          "fingerprint": "aa4aeab390aa4f69228cae3f4602c911bee7145fea3198b899062692b87a5c15",
-          "version": 1
-        }
-      ]
-    },
-    "ZKSign": {
-      "defaultVersion": 1,
-      "versions": [
-        {
-          "fingerprint": "f741eb9792c88ac9914f550fccdde794ccf30ab2bfc7fd31dcf5d37dfb1356b7",
-          "version": 1
-        }
-      ]
     }
   }
 }

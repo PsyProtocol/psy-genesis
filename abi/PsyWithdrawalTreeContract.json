@@ -623,6 +623,33 @@
     },
     {
       "kind": "struct",
+      "name": "ProtocolConfig",
+      "felt_size": 4100,
+      "fields": [
+        {
+          "name": "config",
+          "type": {
+            "kind": "map",
+            "map_kind": "namespaced_map",
+            "key": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "value": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "capacity": 1024,
+            "value_felt_size": 4,
+            "alignment_felts": 4
+          },
+          "offset_within_parent": 0,
+          "felt_size": 4100
+        }
+      ]
+    },
+    {
+      "kind": "struct",
       "name": "WithdrawalLeafAppended",
       "felt_size": 26,
       "fields": [
