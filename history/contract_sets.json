@@ -1,0 +1,65 @@
+{
+  "testnet": [
+    {
+      "first_checkpoint_id": 411171,
+      "last_checkpoint_id": null,
+      "psy_genesis_revision": "d0331c3cf6eb9f10db1908acdfe670ba237de36c",
+      "contracts": [
+        {
+          "contract_id": 0,
+          "name": "token",
+          "contract_name": "PsyTokenContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/PsyTokenContract.json",
+          "state_tree_height": 32,
+          "leaf_hash": "523012d65004a0da94ec7ad65fc8d31b5a7c56ed988afc87e05c62cd90ee2d05"
+        },
+        {
+          "contract_id": 1,
+          "name": "multisig_policy",
+          "contract_name": "MultisigPolicyContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/MultisigPolicyContract.json",
+          "state_tree_height": 11,
+          "leaf_hash": "0dca0fb7ccbebfc7ed45f8e08133cad3caa37740af5f21cec7be43386e0e9762"
+        },
+        {
+          "contract_id": 2,
+          "name": "deposit_tree",
+          "contract_name": "PsyDepositTreeContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/PsyDepositTreeContract.json",
+          "state_tree_height": 15,
+          "leaf_hash": "5bab59581c297664dc0d62ed1302ca679e1303d996466b5278f60c83b511f799"
+        },
+        {
+          "contract_id": 3,
+          "name": "withdrawal_tree",
+          "contract_name": "PsyWithdrawalTreeContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/PsyWithdrawalTreeContract.json",
+          "state_tree_height": 15,
+          "leaf_hash": "6b116552ff606b7c588be8fd63931502e09dc8023fb31f27d330f2fb73c12e87"
+        },
+        {
+          "contract_id": 4,
+          "name": "usdt",
+          "contract_name": "USDTTokenContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/USDTTokenContract.json",
+          "state_tree_height": 32,
+          "leaf_hash": "862f07309f932288350eba6913213076b01aaf409f7e2aa54334d8491bf754e0"
+        },
+        {
+          "contract_id": 5,
+          "name": "faucet",
+          "contract_name": "PsyFaucetContract",
+          "deployer": 0,
+          "abi_file": "testnet-411171/PsyFaucetContract.json",
+          "state_tree_height": 31,
+          "leaf_hash": "dee0cbb5f77e2bdb7d5724ec25d829158c3ea46b227810cadaf40af2a1dbb3c4"
+        }
+      ]
+    }
+  ]
+}
