@@ -93,44 +93,25 @@
         "felt_size": 4096
       },
       {
-        "name": "recent_root_heads",
+        "name": "chain_root_hashes",
         "type": {
           "kind": "array",
           "item": {
             "kind": "primitive",
-            "name": "Felt"
+            "name": "Hash"
           },
           "length": 256,
-          "item_felt_size": 1
+          "item_felt_size": 4
         },
         "offset": 71948,
-        "felt_size": 256
-      },
-      {
-        "name": "recent_roots",
-        "type": {
-          "kind": "array",
-          "item": {
-            "kind": "array",
-            "item": {
-              "kind": "primitive",
-              "name": "Hash"
-            },
-            "length": 32,
-            "item_felt_size": 4
-          },
-          "length": 256,
-          "item_felt_size": 128
-        },
-        "offset": 72204,
-        "felt_size": 32768
+        "felt_size": 1024
       }
     ],
     "state_layout": {
       "layout_version": 1,
       "encoding_version": 1,
-      "field_count": 9,
-      "slot_count": 104972,
+      "field_count": 8,
+      "slot_count": 72972,
       "fields": [
         {
           "field_id": 1,
@@ -236,40 +217,19 @@
         },
         {
           "field_id": 8,
-          "name": "recent_root_heads",
+          "name": "chain_root_hashes",
           "type": {
             "kind": "array",
             "item": {
               "kind": "primitive",
-              "name": "Felt"
+              "name": "Hash"
             },
             "length": 256,
-            "item_felt_size": 1
+            "item_felt_size": 4
           },
           "start_slot": 71948,
           "payload_offset": 0,
-          "slot_count": 256
-        },
-        {
-          "field_id": 9,
-          "name": "recent_roots",
-          "type": {
-            "kind": "array",
-            "item": {
-              "kind": "array",
-              "item": {
-                "kind": "primitive",
-                "name": "Hash"
-              },
-              "length": 32,
-              "item_felt_size": 4
-            },
-            "length": 256,
-            "item_felt_size": 128
-          },
-          "start_slot": 72204,
-          "payload_offset": 0,
-          "slot_count": 32768
+          "slot_count": 1024
         }
       ],
       "type_proof_plan": {
@@ -343,21 +303,12 @@
           },
           {
             "node_id": 8,
-            "type_key": "array:32:primitive:Hash",
+            "type_key": "array:256:primitive:Hash",
             "circuit_kind": "fixed_array",
             "dependencies": [
               7
             ],
-            "cache_key_material": "state-layout:v1:FixedArray:array:32:primitive:Hash"
-          },
-          {
-            "node_id": 9,
-            "type_key": "array:256:array:32:primitive:Hash",
-            "circuit_kind": "fixed_array",
-            "dependencies": [
-              8
-            ],
-            "cache_key_material": "state-layout:v1:FixedArray:array:256:array:32:primitive:Hash"
+            "cache_key_material": "state-layout:v1:FixedArray:array:256:primitive:Hash"
           }
         ],
         "field_nodes": [
@@ -368,8 +319,7 @@
           4,
           5,
           6,
-          3,
-          9
+          8
         ]
       }
     },
@@ -613,6 +563,40 @@
     ]
   },
   "types": [
+    {
+      "kind": "struct",
+      "name": "ChainRootUpdated",
+      "felt_size": 10,
+      "fields": [
+        {
+          "name": "chain_index",
+          "type": {
+            "kind": "primitive",
+            "name": "Felt"
+          },
+          "offset_within_parent": 0,
+          "felt_size": 1
+        },
+        {
+          "name": "total_count",
+          "type": {
+            "kind": "primitive",
+            "name": "Felt"
+          },
+          "offset_within_parent": 1,
+          "felt_size": 1
+        },
+        {
+          "name": "new_chain_root",
+          "type": {
+            "kind": "primitive",
+            "name": "U256"
+          },
+          "offset_within_parent": 2,
+          "felt_size": 8
+        }
+      ]
+    },
     {
       "kind": "struct",
       "name": "DepositLeafAppended",

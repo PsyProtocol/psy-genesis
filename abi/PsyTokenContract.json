@@ -402,7 +402,7 @@
       },
       {
         "name": "claim_deposit",
-        "method_id": 1577908089,
+        "method_id": 1547264085,
         "state_mutability": "external",
         "inputs": [
           {
@@ -470,6 +470,14 @@
             "felt_size": 1
           },
           {
+            "name": "deposit_checkpoint_id",
+            "type": {
+              "kind": "primitive",
+              "name": "Felt"
+            },
+            "felt_size": 1
+          },
+          {
             "name": "r0",
             "type": {
               "kind": "primitive",
@@ -495,7 +503,7 @@
           }
         ],
         "outputs": [],
-        "input_felt_count": 105,
+        "input_felt_count": 106,
         "output_felt_count": 0
       },
       {
@@ -719,6 +727,40 @@
     ]
   },
   "types": [
+    {
+      "kind": "struct",
+      "name": "ChainRootUpdated",
+      "felt_size": 10,
+      "fields": [
+        {
+          "name": "chain_index",
+          "type": {
+            "kind": "primitive",
+            "name": "Felt"
+          },
+          "offset_within_parent": 0,
+          "felt_size": 1
+        },
+        {
+          "name": "total_count",
+          "type": {
+            "kind": "primitive",
+            "name": "Felt"
+          },
+          "offset_within_parent": 1,
+          "felt_size": 1
+        },
+        {
+          "name": "new_chain_root",
+          "type": {
+            "kind": "primitive",
+            "name": "U256"
+          },
+          "offset_within_parent": 2,
+          "felt_size": 8
+        }
+      ]
+    },
     {
       "kind": "struct",
       "name": "ClaimEvent",
@@ -1110,7 +1152,7 @@
     {
       "kind": "struct",
       "name": "PsyDepositTreeContract",
-      "felt_size": 104972,
+      "felt_size": 72972,
       "fields": [
         {
           "name": "root",
@@ -1201,37 +1243,18 @@
           "felt_size": 4096
         },
         {
-          "name": "recent_root_heads",
+          "name": "chain_root_hashes",
           "type": {
             "kind": "array",
             "item": {
               "kind": "primitive",
-              "name": "Felt"
+              "name": "Hash"
             },
             "length": 256,
-            "item_felt_size": 1
+            "item_felt_size": 4
           },
           "offset_within_parent": 71948,
-          "felt_size": 256
-        },
-        {
-          "name": "recent_roots",
-          "type": {
-            "kind": "array",
-            "item": {
-              "kind": "array",
-              "item": {
-                "kind": "primitive",
-                "name": "Hash"
-              },
-              "length": 32,
-              "item_felt_size": 4
-            },
-            "length": 256,
-            "item_felt_size": 128
-          },
-          "offset_within_parent": 72204,
-          "felt_size": 32768
+          "felt_size": 1024
         }
       ]
     },
