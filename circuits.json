@@ -1,11 +1,11 @@
 {
   "compiler_artifact": {
-    "artifactByteSize": 4088506,
-    "artifactSha256": "f4dab3ea319f066117957a71fab2389cb27a7f996bfede4b9d557f9258efa6dd",
-    "compilerRevision": "e38da40264b184bacec82ce6d5028ac639e5364a",
-    "compilerSourcesHash": "9fa4792041f276b3921224fef2ed25f69281be1d888792d667d4b01e64e9f487",
-    "tokenArtifactByteSize": 221334,
-    "tokenArtifactSha256": "ec0dd0a557accc532723283d308ce007726085bccc0881a2abbb113dc07a20dc"
+    "artifactByteSize": 4089682,
+    "artifactSha256": "9a07277fd96fbecf1d71b37659b282148e092a5e8c6faac14820cf9cf65450e0",
+    "compilerRevision": "c0c2aa339c1b4d4adbc7e3d661605ad1149d2534",
+    "compilerSourcesHash": "14b9dbdc528d4840f00fd6b20868ca888dcf2fac0e1395f87f6f38bed307f2cd",
+    "tokenArtifactByteSize": 221632,
+    "tokenArtifactSha256": "63fc9496476b3dcc780576602d485ef3702af4f58924198b0178a02958c80980"
   },
   "networks": {
     "localhost": {

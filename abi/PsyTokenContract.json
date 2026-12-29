@@ -948,10 +948,10 @@
     {
       "kind": "struct",
       "name": "PrivateClaimEvent",
-      "felt_size": 9,
+      "felt_size": 5,
       "fields": [
         {
-          "name": "shield_address",
+          "name": "blinded_nullifier",
           "type": {
             "kind": "primitive",
             "name": "Hash"
@@ -960,21 +960,12 @@
           "felt_size": 4
         },
         {
-          "name": "nullifier_hash",
-          "type": {
-            "kind": "primitive",
-            "name": "Hash"
-          },
-          "offset_within_parent": 4,
-          "felt_size": 4
-        },
-        {
           "name": "amount",
           "type": {
             "kind": "primitive",
             "name": "Felt"
           },
-          "offset_within_parent": 8,
+          "offset_within_parent": 4,
           "felt_size": 1
         }
       ]
