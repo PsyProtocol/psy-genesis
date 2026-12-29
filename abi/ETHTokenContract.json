@@ -90,19 +90,19 @@
             "kind": "primitive",
             "name": "Hash"
           },
-          "capacity": 1048576,
+          "capacity": 1073741824,
           "value_felt_size": 4,
           "alignment_felts": 4
         },
         "offset": 8589934680,
-        "felt_size": 4194308
+        "felt_size": 4294967300
       }
     ],
     "state_layout": {
       "layout_version": 1,
       "encoding_version": 1,
       "field_count": 8,
-      "slot_count": 8594128988,
+      "slot_count": 12884901980,
       "fields": [
         {
           "field_id": 1,
@@ -205,13 +205,13 @@
               "kind": "primitive",
               "name": "Hash"
             },
-            "capacity": 1048576,
+            "capacity": 1073741824,
             "value_felt_size": 4,
             "alignment_felts": 4
           },
           "start_slot": 8589934680,
           "payload_offset": 0,
-          "slot_count": 4194308
+          "slot_count": 4294967300
         }
       ],
       "type_proof_plan": {
@@ -261,13 +261,13 @@
           },
           {
             "node_id": 5,
-            "type_key": "map:Map:1048576:4:primitive:Hash:primitive:Hash",
+            "type_key": "map:Map:1073741824:4:primitive:Hash:primitive:Hash",
             "circuit_kind": "fixed_map",
             "dependencies": [
               3,
               3
             ],
-            "cache_key_material": "state-layout:v1:FixedMap:map:Map:1048576:4:primitive:Hash:primitive:Hash"
+            "cache_key_material": "state-layout:v1:FixedMap:map:Map:1073741824:4:primitive:Hash:primitive:Hash"
           }
         ],
         "field_nodes": [
