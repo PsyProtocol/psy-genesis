@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "contract": {
     "name": "PsyWithdrawalTreeContract",
-    "state_tree_height": 15,
+    "state_tree_height": 31,
     "state": [
       {
         "name": "root",
@@ -91,13 +91,33 @@
         },
         "offset": 67852,
         "felt_size": 4096
+      },
+      {
+        "name": "state_map",
+        "type": {
+          "kind": "map",
+          "map_kind": "map",
+          "key": {
+            "kind": "primitive",
+            "name": "Hash"
+          },
+          "value": {
+            "kind": "primitive",
+            "name": "Hash"
+          },
+          "capacity": 1073741824,
+          "value_felt_size": 4,
+          "alignment_felts": 4
+        },
+        "offset": 71948,
+        "felt_size": 4294967300
       }
     ],
     "state_layout": {
       "layout_version": 1,
       "encoding_version": 1,
-      "field_count": 7,
-      "slot_count": 71948,
+      "field_count": 8,
+      "slot_count": 4295039248,
       "fields": [
         {
           "field_id": 1,
@@ -200,6 +220,28 @@
           "start_slot": 67852,
           "payload_offset": 0,
           "slot_count": 4096
+        },
+        {
+          "field_id": 8,
+          "name": "state_map",
+          "type": {
+            "kind": "map",
+            "map_kind": "map",
+            "key": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "value": {
+              "kind": "primitive",
+              "name": "Hash"
+            },
+            "capacity": 1073741824,
+            "value_felt_size": 4,
+            "alignment_felts": 4
+          },
+          "start_slot": 71948,
+          "payload_offset": 0,
+          "slot_count": 4294967300
         }
       ],
       "type_proof_plan": {
@@ -263,6 +305,23 @@
               0
             ],
             "cache_key_material": "state-layout:v1:FixedArray:array:512:primitive:U256"
+          },
+          {
+            "node_id": 7,
+            "type_key": "primitive:Hash",
+            "circuit_kind": "primitive",
+            "dependencies": [],
+            "cache_key_material": "state-layout:v1:Primitive:primitive:Hash"
+          },
+          {
+            "node_id": 8,
+            "type_key": "map:Map:1073741824:4:primitive:Hash:primitive:Hash",
+            "circuit_kind": "fixed_map",
+            "dependencies": [
+              7,
+              7
+            ],
+            "cache_key_material": "state-layout:v1:FixedMap:map:Map:1073741824:4:primitive:Hash:primitive:Hash"
           }
         ],
         "field_nodes": [
@@ -272,7 +331,8 @@
           2,
           4,
           5,
-          6
+          6,
+          8
         ]
       }
     },

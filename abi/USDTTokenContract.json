@@ -415,16 +415,26 @@
           {
             "name": "token_address",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
           {
             "name": "amount",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
@@ -439,8 +449,13 @@
           {
             "name": "deposit_root",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
@@ -663,32 +678,52 @@
           {
             "name": "token_address",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
           {
             "name": "amount",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
           {
             "name": "recipient",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           },
           {
             "name": "nonce",
             "type": {
-              "kind": "primitive",
-              "name": "U256"
+              "kind": "array",
+              "item": {
+                "kind": "primitive",
+                "name": "U32"
+              },
+              "length": 8,
+              "item_felt_size": 1
             },
             "felt_size": 8
           }
@@ -1269,8 +1304,13 @@
         {
           "name": "amount",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 4,
           "felt_size": 8
@@ -1278,8 +1318,13 @@
         {
           "name": "token_address",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 12,
           "felt_size": 8
@@ -1287,8 +1332,13 @@
         {
           "name": "l2_token_contract_id",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 20,
           "felt_size": 8
@@ -1407,8 +1457,13 @@
         {
           "name": "token_address",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 2,
           "felt_size": 8
@@ -1416,8 +1471,13 @@
         {
           "name": "amount",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 10,
           "felt_size": 8
@@ -1425,8 +1485,13 @@
         {
           "name": "recipient",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 18,
           "felt_size": 8
@@ -1434,8 +1499,13 @@
         {
           "name": "nonce",
           "type": {
-            "kind": "primitive",
-            "name": "U256"
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "name": "U32"
+            },
+            "length": 8,
+            "item_felt_size": 1
           },
           "offset_within_parent": 26,
           "felt_size": 8

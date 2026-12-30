@@ -1,16 +1,16 @@
 {
   "compiler_artifact": {
-    "artifactByteSize": 4089682,
-    "artifactSha256": "9a07277fd96fbecf1d71b37659b282148e092a5e8c6faac14820cf9cf65450e0",
-    "compilerRevision": "51e98fdbb0d38bdad37a4af453d098b2b3812364",
-    "compilerSourcesHash": "984a4b7f28de01f6150669c0e20ea1649dae302c95779bf74b23c4d480759a72",
-    "tokenArtifactByteSize": 221632,
-    "tokenArtifactSha256": "63fc9496476b3dcc780576602d485ef3702af4f58924198b0178a02958c80980"
+    "artifactByteSize": 4098945,
+    "artifactSha256": "c7a17e9d9368e80269a8eddb1e513b88d47218746d0cfc19642a60e29273f300",
+    "compilerRevision": "970154a2c3a48e9102963ea0529f63df9da30ae4",
+    "compilerSourcesHash": "229ae67d20c1b178d81935b23303bc13070d72a3d249f9ec8532ad6866e0f211",
+    "tokenArtifactByteSize": 237790,
+    "tokenArtifactSha256": "0e1243eec4cd616a564b97c643a0af5cb69b5ff56637f6d841bcf096201fcf13"
   },
   "networks": {
     "localhost": {
       "bridge": {
-        "bridgeAggCircuitFingerprint": "0x8fa71119445f0bbebf6138804065f0c28a39e203549e69b50c79698cae9e71c1",
+        "bridgeAggCircuitFingerprint": "0x5382c4d22c3362e676397162d14d8ae705e681cddf8f3559f1e53adaea7f10f6",
         "depositCircuitFingerprint": "0x3aedd5101bd331975fba0c9342ccca876305b16e328ae5b5406b4e3563789d7a",
         "rewardClaimCircuitFingerprint": "0x2a185f596ffc12078d8fed605c47f4a82cf8f824f168656cad20b60dd500eefe",
         "withdrawalCircuitFingerprint": "0x51cb0dc5606ef6412cb64967cf75f5cdfc1b4cf917b027f55681a79af1dd6b2e"
@@ -1464,7 +1464,7 @@
     },
     "testnet": {
       "bridge": {
-        "bridgeAggCircuitFingerprint": "0xa1be8434bad5bfe1e5e69d21b9144f1ea264535528af405bfa3c830a4cc37796",
+        "bridgeAggCircuitFingerprint": "0x6ee7d6ce77dc986e8b33945928a102ea2ee50e704632994804c5959b2f21da30",
         "depositCircuitFingerprint": "0x3aedd5101bd331975fba0c9342ccca876305b16e328ae5b5406b4e3563789d7a",
         "rewardClaimCircuitFingerprint": "0x2a185f596ffc12078d8fed605c47f4a82cf8f824f168656cad20b60dd500eefe",
         "withdrawalCircuitFingerprint": "0x51cb0dc5606ef6412cb64967cf75f5cdfc1b4cf917b027f55681a79af1dd6b2e"
@@ -2875,7 +2875,7 @@
       "contract_name": "PsyWithdrawalTreeContract",
       "deployer": 1114112,
       "name": "withdrawal_tree",
-      "state_tree_height": 15
+      "state_tree_height": 31
     },
     {
       "abi_file": "USDTTokenContract.json",
